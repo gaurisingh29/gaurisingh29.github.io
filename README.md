@@ -1,101 +1,48 @@
-# Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
+# Gauri Singh — portfolio
 
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
+A standalone responsive portfolio built with plain HTML, CSS and JavaScript. It requires no framework, package installation or build step.
 
-# Getting Started
+## Preview locally (Windows)
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your public repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Edit site-wide configuration in `_config.yml` and double check that the `url` is the one that you just selected in the previous step and that `repository` reflects the correct path for your repository.
-1. Add your site content, upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+Extract this ZIP into a separate folder. In VS Code open that folder. Open index.html in your browser, or run in PowerShell:
 
-See more info at https://academicpages.github.io/
+    py -m http.server 8000
 
-### Additional Tutorials
+Visit http://localhost:8000. The portfolio works offline except for external links.
 
-Additional tutorials for working with the Academic Pages template can be found at the following sites:
-- https://jayrobwilliams.com/posts/2020/06/academic-website/
+## Existing assets to retain
 
-## Running locally
+The existing public website exposes these paths. This package does not include their bytes:
+- images/profile.png — copy your existing profile image to this exact path. The page falls back to a monogram if the file is missing.
+- files/resume.pdf — retain or replace with your current resume. Until you add it, the resume links will not resolve.
 
-When you are initially working on your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+No fake social links or project photos are included. All project illustrations are conceptual and labelled as such, rendered with CSS.
 
-1. Clone the repository and made updates as detailed above.
+## Integrate into your GitHub Pages repo — only when ready
 
-### Using a different IDE
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distributions and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    If you see error `Unable to locate package ruby-bundler`, `Unable to locate package nodejs `, run the following:
-    ```bash
-    sudo apt update && sudo apt upgrade -y
-    ```
-    then try running `sudo apt install ruby-dev ruby-bundler nodejs` again.
+1. Clone your existing gaurisingh29.github.io repo, or open the local clone.
+2. Back up the current version and create a new branch for the redesign, e.g.:
 
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
+       git checkout -b portfolio-redesign
 
-    If you see file permission error like `Fetching bundler-2.6.3.gem ERROR:  While executing gem (Gem::FilePermissionError) You don't have write permissions for the /var/lib/gems/3.2.0 directory.` or `Bundler::PermissionError: There was an error while trying to write to /usr/local/bin.`
-    Install Gems Locally (Recommended):
-    ```bash
-    bundle config set --local path 'vendor/bundle'
-    ```
-    then try run `bundle install` again. If succeeded, you should see a folder called `vendor` and `.bundle`.
+3. Copy index.html, style.css, script.js, and .nojekyll into the root of that clone. Retain your existing images/ and files/ directories. Do not delete your existing site files while testing.
+4. Check GitHub Pages settings (Settings > Pages). If a Jekyll deployment workflow is configured, do not merge/publish until you have confirmed a static branch-based deployment or adjusted the workflow to upload the static site. .nojekyll disables automatic Jekyll processing in branch-based Pages. Existing Jekyll-generated pages may no longer be served, so preserve any pages you still need as static HTML or migrate them first.
+5. Review project details, lab notes, photo and résumé links. Preview locally. Commit and push the new branch when you're ready:
 
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change to Markdown (*.md) and HTML files, while changes to the core template and configuration (i.e., `_config.yml`) will require stopping and restarting Jekyll.
-    You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
+       git add index.html style.css script.js .nojekyll
+       git commit -m "Build custom engineering portfolio"
+       git push -u origin portfolio-redesign
 
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
+6. Open a pull request into your current publishing branch, review the changes, then merge only when you approve publishing. Keep the old branch/commit available for rollback.
 
-## Using Docker
+Nothing has been pushed, published or overwritten by this package.
 
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
+## Editing
 
-You can build and execute the container by running the following command in the repository:
+- index.html: bio, project descriptions, project statuses, notes and links
+- style.css: layout, ivory/sage palette, illustrations and responsive design
+- script.js: persisted dark mode, mobile navigation, project filters and gentle reveal animation
 
-```bash
-chmod -R 777 .
-docker compose up
-```
+### Content review
 
-You should now be able to access the website from `localhost:4000`.
-
-### Using the DevContainer in VS Code
-
-If you are using [Visual Studio Code](https://code.visualstudio.com/) you can use the [Dev Container](https://code.visualstudio.com/docs/devcontainers/containers) that comes with this Repository. Normally VS Code detects that a development container configuration is available and asks you if you want to use the container. If this doesn't happen you can manually start the container by **F1->DevContainer: Reopen in Container**. This restarts your VS Code in the container and automatically hosts your academic page locally on http://localhost:4000. All changes will be updated live to that page after a few seconds.
-
-# Maintenance
-
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
-
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii), and additional maintainers would be welcome.
-
-## Bugfixes and enhancements
-
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of the template to your fork as well.
-
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize, although [rebasing](https://git-scm.com/docs/git-rebase) the changes from this template will work along with manually [cherry picking](https://git-scm.com/docs/git-cherry-pick) the relevant commits. If you are not comfortable with the Git command line, you can save your various `.yml` configuration files and Markdown files, delete the repository, and fork it again. 
-
----
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
-
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+Public bio, IIT Kanpur affiliation, ARIITK and Electronics Club roles, email, GitHub account, photo path and résumé path were taken from the existing site. Project progress is based on your previously described work, not independently audited. Prior work is not labelled complete without confirmation; ongoing projects have explicit milestones. Review the proposed narrative and lab-note wording before publishing, because they are drafted in your voice.

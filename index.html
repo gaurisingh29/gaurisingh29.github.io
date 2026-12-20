@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gauri Singh — Electrical Engineering undergraduate at IIT Kanpur, exploring embedded systems, robotics and hardware intelligence.">
+  <meta name="theme-color" content="#f7f5ee">
+  <title>Gauri Singh — Engineering portfolio</title>
+  <script>try{const t=localStorage.getItem('gauri-theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="#top" aria-label="Gauri Singh, home"><span class="brand-mark">g<span>.</span></span><span>gauri singh</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#notes">Lab notes</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to dark mode" title="Toggle color theme"><span aria-hidden="true" id="theme-icon">☾</span></button>
+      <button id="menu-toggle" class="icon-button menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="container">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="status-dot"></span> IIT KANPUR · ELECTRICAL ENGINEERING</p>
+      <h1 id="hero-title">Hi, I'm Gauri<span class="accent">.</span></h1>
+      <p class="hero-subtitle">Building things that <em>think, sense</em> and <em>move.</em></p>
+      <p class="intro">I'm an electrical engineering undergraduate exploring the space between hardware, software and intelligence — one circuit, robot and experiment at a time.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="https://github.com/gaurisingh29" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="socials"><a href="mailto:gaurisingh1729@gmail.com">Email ↗</a><a href="files/resume.pdf">Résumé ↗</a></div>
+    </div>
+    <div class="hero-visual" aria-label="Illustration of an engineering notebook">
+      <div class="folio-top"><span>ENGINEERING NOTEBOOK</span><span>GS / EE</span></div>
+      <div class="circuit-board" aria-hidden="true">
+        <div class="trace t1"></div><div class="trace t2"></div><div class="trace t3"></div><div class="trace t4"></div>
+        <div class="trace t5"></div><div class="trace t6"></div>
+        <div class="chip">
+          <div class="pins pins-top"></div><div class="pins pins-bottom"></div><div class="pins pins-left"></div><div class="pins pins-right"></div>
+          <div class="chip-face"><span class="chip-notch"></span><span>gs.</span><small>BUILD · LEARN</small></div>
+        </div>
+        <span class="signal-label sl1">VCC</span><span class="signal-label sl2">DATA</span><span class="signal-label sl3">GND</span>
+        <span class="cross c1">+</span><span class="cross c2">+</span>
+      </div>
+      <div class="folio-bottom"><span>Hardware × Intelligence</span><span class="handwritten">always tinkering.</span></div>
+    </div>
+  </section>
+  <section class="now-strip" id="now" aria-labelledby="now-heading">
+    <div class="now-key"><span class="status-dot"></span><h2 id="now-heading">Currently building</h2></div>
+    <p>Exploring neural networks on FPGAs, autonomous navigation and a little ESP32 desk companion.</p>
+    <a href="#projects" class="inline-link">See what's in progress <span aria-hidden="true">↘</span></a>
+  </section>
+  <section id="about" class="section about-section">
+    <div class="section-heading"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by design.</h2></div></div>
+    <div class="about-grid">
+      <div class="portrait-wrap">
+        <div class="portrait">
+          <div class="portrait-placeholder" aria-hidden="true">G<span>.</span></div>
+          <img id="profile-photo" src="images/profile.png" alt="Gauri Singh" width="360" height="360">
+        </div>
+        <div><strong>Gauri Singh</strong><span>Electrical Engineering · IIT Kanpur</span></div>
+      </div>
+      <div class="about-copy">
+        <p>I'm a second-year Electrical Engineering student at the Indian Institute of Technology Kanpur. I like taking ideas out of notebooks and turning them into something that actually works.</p>
+        <p>As part of the <strong>Aerial Robotics Team (ARIITK)</strong> and a secretary at the <strong>Electronics Club, IIT Kanpur</strong>, I've explored autonomous systems, path planning, signal processing and IoT. I'm learning to bring embedded systems and machine learning together.</p>
+        <p>Outside my immediate engineering work, courses in neurobiology and cognitive science have made me curious about the human brain — and about how robotics and electronics might help solve problems in medicine and healthcare.</p>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="section">
+    <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects & experiments.</h2></div><a href="https://github.com/gaurisingh29" target="_blank" rel="noopener" class="inline-link">More on GitHub ↗</a></div>
+    <div class="filter-row" aria-label="Filter projects">
+      <button class="filter active" type="button" data-filter="all" aria-pressed="true">All work</button><button class="filter" type="button" data-filter="embedded" aria-pressed="false">Embedded</button><button class="filter" type="button" data-filter="digital" aria-pressed="false">FPGA / RTL</button><button class="filter" type="button" data-filter="robotics" aria-pressed="false">Robotics</button><button class="filter" type="button" data-filter="research" aria-pressed="false">Computational</button>
+      <span id="filter-status" class="sr-only" role="status"></span>
+    </div>
+    <div class="project-grid">
+      <article class="project-card" data-category="embedded" id="deskbot">
+        <div class="project-art desk-art" aria-hidden="true"><div class="art-label">ESP32-S3<br>GC9A01 DISPLAY</div><div class="robot"><div class="robot-screen"><i></i><i></i><span></span></div><div class="robot-base"></div></div><span class="art-caption">display prototype · concept illustration</span></div>
+        <div class="project-body"><div class="project-meta"><span>EMBEDDED SYSTEMS</span><span class="state progress">In progress</span></div><h3>DeskBot</h3><p>A tiny desk companion built around the ESP32-S3, with an expressive round display and plans for useful offline interactions.</p><div class="milestone"><strong>Milestone:</strong> Display-driver and firmware bring-up.</div><div class="tags"><span>ESP-IDF</span><span>C</span><span>SPI</span></div></div>
+      </article>
+      <article class="project-card" data-category="digital" id="fpga">
+        <div class="project-art fpga-art" aria-hidden="true"><div class="art-label">MNIST CNN<br>HARDWARE INFERENCE</div><div class="cnn-visual"><div class="digit">7</div><span>→</span><div class="layers"><i></i><i></i><i></i></div><span>→</span><div class="output"><b>7</b><small>0–9</small></div></div><span class="art-caption">target inference pipeline</span></div>
+        <div class="project-body"><div class="project-meta"><span>HARDWARE ACCELERATION</span><span class="state progress">In progress</span></div><h3>Machine learning on FPGA</h3><p>Learning and mentoring an end-to-end handwritten digit recognition project, from a PyTorch CNN to integer arithmetic and Verilog inference.</p><div class="milestone"><strong>Milestone:</strong> Basic RTL building blocks and MNIST data setup.</div><div class="tags"><span>Verilog</span><span>PyTorch</span><span>FPGA</span></div><a class="card-link" href="https://github.com/gaurisingh29/Machine_Learning_on_FPGA" target="_blank" rel="noopener">Repository ↗</a></div>
+      </article>
+      <article class="project-card" data-category="robotics" id="nidar">
+        <div class="project-art rover-art" aria-hidden="true"><div class="art-label">AUTONOMOUS SYSTEMS<br>ROS 2</div><div class="map-art"><div class="map-wall w1"></div><div class="map-wall w2"></div><div class="map-wall w3"></div><div class="route-line"></div><div class="rover"><i></i><i></i></div><div class="target">◎</div></div><span class="art-caption">navigation concept illustration</span></div>
+        <div class="project-body"><div class="project-meta"><span>ROBOTICS</span><span class="state progress">In progress</span></div><h3>NiDAR · aerial-ground autonomy</h3><p>Team work on a symbiotic rover and UAV system, exploring autonomous navigation, pose detection and real-time perception.</p><div class="milestone"><strong>Focus:</strong> ROS 2, Cartographer and path planning.</div><div class="tags"><span>ROS 2</span><span>Docker</span><span>SLAM</span></div></div>
+      </article>
+      <article class="project-card" data-category="digital" id="riscv">
+        <div class="project-art rtl-art" aria-hidden="true"><div class="art-label">RISC-V<br>DATAPATH</div><div class="logic-visual"><div class="logic-box">REG</div><span>→</span><div class="alu">ALU</div><span>→</span><div class="logic-box">WB</div></div><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-caption">simplified datapath illustration</span></div>
+        <div class="project-body"><div class="project-meta"><span>DIGITAL DESIGN</span><span class="state progress">In progress</span></div><h3>RISC-V processor</h3><p>Building up a processor from RTL modules, understanding instruction decoding, ALU operations and simulation through testbenches.</p><div class="milestone"><strong>Focus:</strong> ALU, immediate generation and verification.</div><div class="tags"><span>Verilog</span><span>Icarus</span><span>GTKWave</span></div><a class="card-link" href="https://github.com/gaurisingh29/EEA-Projects_26-27" target="_blank" rel="noopener">Coursework repo ↗</a></div>
+      </article>
+      <article class="project-card" data-category="research" id="ert">
+        <div class="project-art ert-art" aria-hidden="true"><div class="art-label">INVERSE PROBLEMS<br>ERT</div><div class="ert-visual"><div class="electrode-ring"><div class="heat"></div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="scale"><span></span><b>σ</b></div></div><span class="art-caption">conceptual conductivity map</span></div>
+        <div class="project-body"><div class="project-meta"><span>COMPUTATIONAL ENGINEERING</span><span class="state progress">In progress</span></div><h3>ERT damage detection</h3><p>Exploring electrical resistance tomography and inverse methods for estimating material properties from measurements.</p><div class="milestone"><strong>Milestone:</strong> Two-layer least-squares fit and Monte Carlo noise study completed.</div><div class="tags"><span>Python</span><span>NumPy</span><span>pyEIT</span></div><a class="card-link" href="https://github.com/gaurisingh29/EEA-Projects_26-27/tree/main/ERT%20Damage%20Detection" target="_blank" rel="noopener">Coursework repo ↗</a></div>
+      </article>
+      <article class="project-card" data-category="robotics embedded" id="vision-rover">
+        <div class="project-art vision-art" aria-hidden="true"><div class="art-label">VISION<br>CONTROL</div><div class="vision-visual"><div class="camera"><div></div></div><span>→</span><div class="mini-rover"><i></i><i></i></div></div><span class="art-caption">vision-to-motion concept</span></div>
+        <div class="project-body"><div class="project-meta"><span>ROBOTICS · ELECTRONICS CLUB</span><span class="state past">Prior work</span></div><h3>Vision-controlled rover</h3><p>An Electronics Club hardware project exploring the use of vision in controlling rover movement.</p><div class="milestone"><strong>Experience:</strong> Hardware and vision-controlled systems.</div><div class="tags"><span>Robotics</span><span>Computer vision</span></div></div>
+      </article>
+    </div>
+  </section>
+  <section id="notes" class="section notes-section">
+    <div class="section-heading"><div><p class="eyebrow">LAB NOTES</p><h2>Things I'm figuring out.</h2><p class="section-intro">Short technical notes from my current learning.</p></div></div>
+    <div class="note-list">
+      <details class="note"><summary><span class="note-icon">RTL</span><div><h3>Why a multiply-accumulate needs extra bits</h3><span>Digital logic · Verilog</span></div><span class="expand" aria-hidden="true">+</span></summary><div class="note-content"><p>Multiplying two unsigned 8-bit numbers can produce a 16-bit result: 255 × 255 = 65,025. Adding another 8-bit value can take the sum up to 65,280, still within 16 bits. If the accumulated value is already 16 bits, however, a 17th bit may be needed. In neural-network hardware, the accumulator width must account for how many products are summed, their signedness and the worst-case magnitude.</p></div></details>
+      <details class="note"><summary><span class="note-icon">ML</span><div><h3>From floating-point CNNs to hardware inference</h3><span>Machine learning · FPGA</span></div><span class="expand" aria-hidden="true">+</span></summary><div class="note-content"><p>Training a network in Python is only the first step. To implement inference in RTL, the weights must be frozen and represented in an agreed numeric format. A software integer reference can then define rounding, scaling and overflow behavior, giving the FPGA testbench a reliable result to compare against.</p></div></details>
+      <details class="note"><summary><span class="note-icon">ERT</span><div><h3>What least squares tells us about noisy data</h3><span>Numerical methods · ERT</span></div><span class="expand" aria-hidden="true">+</span></summary><div class="note-content"><p>Least squares estimates model parameters by minimizing squared residuals. A useful next step is to repeat the fit on many simulated noisy measurements and inspect the spread of the fitted parameters. In a fixed linear model, doubling the standard deviation of measurement noise also doubles the standard deviation of the parameter estimates, assuming the noise distribution scales accordingly.</p></div></details>
+    </div>
+  </section>
+  <section id="skills" class="section">
+    <div class="section-heading"><div><p class="eyebrow">TOOLKIT</p><h2>What I work with.</h2></div></div>
+    <div class="skills-grid">
+      <div class="skill"><span class="skill-symbol">&lt;/&gt;</span><h3>Code & computation</h3><p>C, C++, Python, NumPy, PyTorch</p></div>
+      <div class="skill"><span class="skill-symbol">⊞</span><h3>Hardware & RTL</h3><p>ESP32, ESP-IDF, Verilog, Icarus Verilog, GTKWave</p></div>
+      <div class="skill"><span class="skill-symbol">⌁</span><h3>Robotics & tools</h3><p>ROS 2, Gazebo, Docker, Cartographer, Fusion 360, Git</p></div>
+    </div>
+    <div class="involvement">
+      <div><p class="eyebrow">ON CAMPUS</p><h3>Aerial Robotics Team (ARIITK)</h3><p>Autonomous aerial and ground systems.</p></div>
+      <div><p class="eyebrow">ON CAMPUS</p><h3>Electronics Club, IIT Kanpur</h3><p>Secretary · hardware projects and ML-on-FPGA mentorship.</p></div>
+    </div>
+  </section>
+  <section id="contact" class="contact-panel">
+    <div><p class="eyebrow">GET IN TOUCH</p><h2>Let's build something<span class="accent">.</span></h2><p>I'm interested in embedded systems, robotics, hardware intelligence and interdisciplinary research. I'd love to connect with people working in these areas.</p></div>
+    <div class="contact-links"><a href="mailto:gaurisingh1729@gmail.com">Email me <span>↗</span></a><a href="https://github.com/gaurisingh29" target="_blank" rel="noopener">GitHub <span>↗</span></a><a href="files/resume.pdf">Résumé <span>↗</span></a></div>
+  </section>
+</main>
+<footer class="footer container"><span>© <span id="year">2026</span> Gauri Singh</span><span>IIT Kanpur · India</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
