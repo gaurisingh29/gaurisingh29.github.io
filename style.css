@@ -1563,3 +1563,19 @@ nav a.active:after {
     min-width: 43px;
     text-align: center
 }
+
+.page-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+@media (max-width: 640px) {
+    .page-links {
+        justify-content: flex-end;
+        gap: 10px;
+    }
+}
