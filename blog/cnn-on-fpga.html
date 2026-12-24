@@ -3,48 +3,50 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <title> Implementing CNN on FPGA</title>
+    <title>Implementing CNN on FPGA | Gauri Singh</title>
 
+    <!-- Global website theme -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Blog-specific formatting -->
     <link rel="stylesheet" href="blog.css">
 
-    <style>
-        .article-content {
-            max-width: 900px;
-            margin: 50px auto;
-            padding: 20px 30px;
-            line-height: 1.8;
-        }
+    <!-- Website favicon -->
+    <link rel="icon" href="../favicon.ico">
 
-        .article-content h2 {
-            margin-top: 40px;
-        }
+    <!-- Load the existing theme preference -->
+    <script>
+        const theme = localStorage.getItem("gauri-theme");
 
-        .article-content h3 {
-            margin-top: 25px;
+        if (theme) {
+            document.documentElement.dataset.theme = theme;
+        } else if (matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.dataset.theme = "dark";
         }
+    </script>
 
-        .article-content li {
-            margin-bottom: 8px;
-        }
-
-        .article-content hr {
-            margin: 30px 0;
-            opacity: 0.2;
-        }
-    </style>
 </head>
 
 <body>
 
-    <main class="article-content">
+    <main class="blog-container">
 
-        <a href="index.html">← Back to Blog</a>
-        
-        <section class="cnn-on-fpga">
+        <a class="back-link" href="index.html">
+            ← Back to Blog
+        </a>
 
-    <h3>Learning Resources: PyTorch &amp; CNNs</h3>
+        <header class="blog-header">
+
+            <h1>
+                Learning Resources: PyTorch &amp; CNNs<span class="accent">.</span>
+            </h1>
+
+        </header>
+
+        <article class="article-content">
 
     <h3>1. Core Reading — PyTorch (1–2 hours)</h3>
 
@@ -242,8 +244,13 @@
     </ol>
 
 </section>
+        </article>
 
-            </main>
+    </main>
+
+    <footer class="blog-footer">
+        Gauri Singh · IIT Kanpur
+    </footer>
 
 </body>
 </html>
